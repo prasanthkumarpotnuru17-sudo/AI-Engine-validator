@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Input data and generated outputs are large / run-specific — not versioned
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep

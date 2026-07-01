@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/AI-Ranking-Engine/.venv/Scripts/python.exe",
+  "python.analysis.extraPaths": []
+}
